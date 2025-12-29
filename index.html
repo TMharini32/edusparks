@@ -1,0 +1,169 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eduspark - Event Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Eduspark</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="login.html">Login</a>
+            <a href="admin.html">Admin</a>
+        </nav>
+    </header>
+    <main>
+        <section id="events">
+            <h2>Our Events</h2>
+            <div class="event-grid">
+                <div class="event-card">
+                    <h3>Birthday Event</h3>
+                    <p>Celebrate your special day with our customized birthday packages.</p>
+                    <p class="price">Price: $500</p>
+                    <button onclick="bookEvent('Birthday Event', 500)">Book Now</button>
+                </div>
+                <div class="event-card">
+                    <h3>Marriage Event</h3>
+                    <p>Make your wedding unforgettable with our elegant arrangements.</p>
+                    <p class="price">Price: $2000</p>
+                    <button onclick="bookEvent('Marriage Event', 2000)">Book Now</button>
+                </div>
+                <div class="event-card">
+                    <h3>College Freshers Day</h3>
+                    <p>Welcome new students with fun activities and celebrations.</p>
+                    <p class="price">Price: $300</p>
+                    <button onclick="bookEvent('College Freshers Day', 300)">Book Now</button>
+                </div>
+                <div class="event-card">
+                    <h3>Symposium</h3>
+                    <p>Host academic discussions and presentations in a professional setting.</p>
+                    <p class="price">Price: $800</p>
+                    <button onclick="bookEvent('Symposium', 800)">Book Now</button>
+                </div>
+                <div class="event-card">
+                    <h3>Annual Day</h3>
+                    <p>Celebrate the year's achievements with performances and awards.</p>
+                    <p class="price">Price: $1000</p>
+                    <button onclick="bookEvent('Annual Day', 1000)">Book Now</button>
+                </div>
+                <div class="event-card">
+                    <h3>Farewell Party</h3>
+                    <p>Bid farewell to graduates with memorable events and gatherings.</p>
+                    <p class="price">Price: $400</p>
+                    <button onclick="bookEvent('Farewell Party', 400)">Book Now</button>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
+=======
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eduspark - Professional Event Management</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <a href="#" class="logo">Eduspark</a>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="#events">Events</a></li>
+                    <li><a href="login.html">Login</a></li>
+                    <li><a href="admin.html">Admin</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="container">
+            <h1 class="fade-in-up">Welcome to Eduspark</h1>
+            <p class="fade-in-up">Professional event management services for all your special occasions. From birthdays to corporate events, we make every moment unforgettable.</p>
+            <a href="#events" class="cta-button fade-in-up">Explore Events</a>
+        </div>
+    </section>
+
+    <section id="events" class="events">
+        <div class="container">
+            <h2 class="section-title">Our Premium Events</h2>
+            <div class="event-grid">
+                <div class="event-card fade-in-up">
+                    <div class="event-image" style="background-image: url('https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60');"></div>
+                    <div class="event-content">
+                        <h3>Birthday Celebration</h3>
+                        <p>Celebrate your special day with our customized birthday packages, complete with decorations, entertainment, and gourmet catering.</p>
+                        <p class="price">Starting from $500</p>
+                        <button class="book-btn" onclick="bookEvent('Birthday Celebration', 500)">Book Now</button>
+                    </div>
+                </div>
+                <div class="event-card fade-in-up">
+                    <div class="event-image" style="background-image: url('https://images.unsplash.com/photo-1519741497674-611481863552?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60');"></div>
+                    <div class="event-content">
+                        <h3>Wedding Ceremony</h3>
+                        <p>Make your wedding day magical with our comprehensive wedding planning services, including venue selection and coordination.</p>
+                        <p class="price">Starting from $2000</p>
+                        <button class="book-btn" onclick="bookEvent('Wedding Ceremony', 2000)">Book Now</button>
+                    </div>
+                </div>
+                <div class="event-card fade-in-up">
+                    <div class="event-image" style="background-image: url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60');"></div>
+                    <div class="event-content">
+                        <h3>College Freshers Day</h3>
+                        <p>Welcome new students with exciting activities, icebreakers, and celebrations that create lasting memories.</p>
+                        <p class="price">Starting from $300</p>
+                        <button class="book-btn" onclick="bookEvent('College Freshers Day', 300)">Book Now</button>
+                    </div>
+                </div>
+                <div class="event-card fade-in-up">
+                    <div class="event-image" style="background-image: url('https://images.unsplash.com/photo-1540575467063-178a50c2df87?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60');"></div>
+                    <div class="event-content">
+                        <h3>Academic Symposium</h3>
+                        <p>Host professional academic discussions and presentations in our state-of-the-art conference facilities.</p>
+                        <p class="price">Starting from $800</p>
+                        <button class="book-btn" onclick="bookEvent('Academic Symposium', 800)">Book Now</button>
+                    </div>
+                </div>
+                <div class="event-card fade-in-up">
+                    <div class="event-image" style="background-image: url('https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60');"></div>
+                    <div class="event-content">
+                        <h3>Annual Day Celebration</h3>
+                        <p>Celebrate achievements with spectacular performances, awards ceremony, and entertainment for all ages.</p>
+                        <p class="price">Starting from $1000</p>
+                        <button class="book-btn" onclick="bookEvent('Annual Day Celebration', 1000)">Book Now</button>
+                    </div>
+                </div>
+                <div class="event-card fade-in-up">
+                    <div class="event-image" style="background-image: url('https://images.unsplash.com/photo-1511795409834-ef04bbd61622?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60');"></div>
+                    <div class="event-content">
+                        <h3>Farewell Party</h3>
+                        <p>Bid farewell to graduates with memorable events, photo booths, and celebrations that honor their journey.</p>
+                        <p class="price">Starting from $400</p>
+                        <button class="book-btn" onclick="bookEvent('Farewell Party', 400)">Book Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 Eduspark Event Management. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <button class="view-toggle" id="viewToggle" title="Toggle View"></button>
+
+    <script src="script.js"></script>
+</body>
+</html>

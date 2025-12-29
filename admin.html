@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - Eduspark</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">Eduspark</a>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="login.html">Login</a></li>
+                    <li><a href="admin.html">Admin</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="admin-dashboard">
+        <div class="container">
+            <h2 class="section-title">Admin Dashboard</h2>
+            <div class="dashboard-grid">
+                <div class="dashboard-card fade-in-up">
+                    <h3>Total Events</h3>
+                    <p>6</p>
+                    <button class="dashboard-btn">View Events</button>
+                </div>
+                <div class="dashboard-card fade-in-up">
+                    <h3>Total Bookings</h3>
+                    <p id="totalBookings">0</p>
+                    <button class="dashboard-btn">View Bookings</button>
+                </div>
+                <div class="dashboard-card fade-in-up">
+                    <h3>Revenue</h3>
+                    <p id="totalRevenue">$0</p>
+                    <button class="dashboard-btn">View Reports</button>
+                </div>
+            </div>
+
+            <div class="bookings-list fade-in-up">
+                <h3>Recent Bookings</h3>
+                <div id="bookingsList">
+                    <!-- Bookings will be displayed here -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
